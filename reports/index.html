@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surface Atlas · Inspection workbench</title><link rel="stylesheet" href="workbench.css">
+<script defer src="dashboard-data.js"></script><script defer src="workbench.js"></script></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true"></span>Surface Atlas</div>
+<span class="edition">Manufacturing quality / KolektorSDD</span></header>
+<main><div class="intro"><div><h1>Inspection workbench</h1>
+<p>Allocate a review budget and see which component surfaces it covers.</p></div>
+<a href="decision-curves.png">View decision curves ↗</a></div>
+<section class="controls" aria-label="Review settings">
+<div><label for="condition">Image condition</label><select id="condition">
+<option value="score">Original capture</option><option value="blur2">Blur · 2 px radius</option>
+<option value="blur5">Blur · 5 px radius</option></select></div>
+<div class="budget"><label for="budget">Views per component <output for="budget" id="k"></output></label>
+<input id="budget" type="range" min="1" max="8" value="2"></div></section>
+<section class="overview" aria-label="Review outcomes">
+<article><h2>Items with a defect found</h2><strong id="found"></strong><small>Ranked review across the evaluation set</small></article>
+<article><h2>Views sent to review</h2><strong id="reviewed"></strong><small id="workload"></small></article>
+<article><h2>Gain over random review</h2><strong id="gain"></strong><small>Additional items found, in expectation</small></article></section>
+<div class="workspace"><section class="inspection"><div class="section-title"><div><h2>Surface views</h2>
+<p>Ranked selection outlined in teal. Gold dots mark human annotations.</p></div>
+<div><label for="item">Component</label><select id="item"></select></div></div>
+<div class="strip" id="strip"></div><div class="strip-foot"><span id="item-result" aria-live="polite"></span>
+<span>Original photographs in position order</span></div></section>
+<aside><h2>Policy comparison</h2><p>Items captured at the same review budget. Randomized policies show expected counts.</p>
+<div id="bars"></div><div class="audit"><h3>Audit precision</h3><p id="audit"></p></div></aside></div>
+<footer><p>All source components were selected for known defects. Counts describe visible defects within this collection.</p>
+<p>Photographs and annotations © Kolektor Group and ViCoS. Thumbnails resized for inspection.
+<a href="https://www2.vicos.si/resources/kolektorsdd/">Dataset</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p></footer>
+</main></body></html>

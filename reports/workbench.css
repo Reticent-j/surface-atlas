@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ink:#1d302d;--muted:#52645e;--rule:#cbd3c8;--teal:#006a5b;--paper:#f4f5ef;--gold:#cb7216}*{box-sizing:border-box}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}
+header{padding:17px max(5vw,24px);display:flex;align-items:center;justify-content:space-between;background:#102e29;color:#f5f6ee}
+.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:700;letter-spacing:-.8px}
+.mark{display:inline-block;width:22px;height:24px;background:repeating-linear-gradient(115deg,#a8e7cd 0 3px,transparent 3px 6px)}
+.edition,small,footer,.strip-foot{font-size:13px}.edition{color:#c6ded2}main{max-width:1450px;margin:auto;padding:30px max(5vw,24px) 20px}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-weight:500;letter-spacing:-2px;font-size:clamp(38px,4.5vw,64px)}
+.intro,.section-title,.strip-foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.intro{margin-bottom:27px}
+p,small,.strip-foot{color:var(--muted);line-height:1.55}.intro p{margin-top:4px}.intro a,footer a{color:var(--teal)}
+.controls{display:flex;gap:50px;align-items:end;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:15px 0}
+label,article h2{display:block;font-size:13px;font-weight:650}select{font:inherit;font-size:14px;border:1px solid #a7b4a7;color:var(--ink);border-radius:4px;padding:6px;background:#fff}
+label+select{margin-top:5px}.budget{width:min(370px,48%)}.budget label{display:flex;justify-content:space-between}input[type=range]{width:100%;accent-color:var(--teal)}output{color:var(--teal)}
+.overview{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0 24px;border-bottom:1px solid var(--rule);margin-bottom:22px}
+.overview article+article{border-left:1px solid var(--rule);padding-left:24px}article strong{display:block;color:var(--teal);font-size:clamp(32px,3.6vw,53px);letter-spacing:-2px;line-height:1.25;font-variant-numeric:tabular-nums}
+h2{font-size:22px;letter-spacing:-.7px}article h2{letter-spacing:0}h3{font-size:15px}.workspace{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(220px,1fr);gap:24px}
+.inspection,aside{background:#fff;border:1px solid var(--rule);border-radius:7px;padding:20px}.section-title p,aside p{font-size:13px}.section-title{align-items:start}.section-title label{font-size:11px}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:20px 0 13px}
+.photo{aspect-ratio:88/216;background-image:url(views.jpg);border-radius:2px;position:relative}
+.selected .photo{outline:3px solid var(--teal);outline-offset:-3px}.positive .photo::after{content:"";display:block;position:absolute;bottom:7px;right:6px;width:9px;height:9px;background:#ffb958;border:1px solid #463624;border-radius:100%}
+.caption{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:6px;font:11px/1.35 Consolas,monospace;color:var(--muted)}
+.selected .caption{color:var(--teal);font-weight:bold}.strip-foot{align-items:start;flex-wrap:wrap;gap:3px;font-size:11px}.strip-foot span:first-child{font-weight:700;color:var(--ink)}
+aside h2{margin-bottom:6px}.bar-label{display:flex;justify-content:space-between;font-size:13px;margin:13px 0 4px}.track{height:8px;background:#eef0e9}.track i{display:block;height:100%;background:var(--teal)}.policy:nth-child(2) i{background:#ae632f}.policy:nth-child(3) i{background:#83958d}
+.audit{border-top:1px solid var(--rule);margin-top:18px;padding-top:10px}footer{border-top:1px solid var(--rule);margin-top:24px;padding-top:14px}footer p{font-size:12px}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c77428;outline-offset:3px}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.intro{align-items:start}.edition{font-size:11px}}
+@media(max-width:600px){main{padding:18px 14px}.intro{display:block}.intro a{display:inline-block;margin-top:10px;font-size:13px}.controls{gap:18px}.overview{gap:9px}.overview article+article{padding-left:8px}article h2,small{font-size:11px}.inspection,aside{padding:12px}.section-title{gap:6px}.strip{gap:3px}.edition{max-width:110px;text-align:right}.caption{font-size:9px}.section-title p{font-size:12px}}

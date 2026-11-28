@@ -1,0 +1,866 @@
+[
+  {
+    "component_id": "kos01",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos02",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 0,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos03",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 2,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos04",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos05",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos06",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 7,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 5,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos07",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos08",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 2,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos09",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 5,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos10",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos11",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 4,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 0,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos12",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos13",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos14",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos15",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 5,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos16",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos17",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos18",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 0,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos19",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos20",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 4,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 7,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos21",
+    "eligible_views": 7,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.16666666666666666
+      }
+    ]
+  },
+  {
+    "component_id": "kos22",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos23",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos24",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos25",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 4,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos27",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 0,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos28",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 5,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos29",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 0,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos30",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 0,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 7,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos31",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos32",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 1,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos33",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos35",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos36",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos37",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 0,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 2,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos38",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos39",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 7,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos40",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos41",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 7,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos42",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos43",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 0,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos44",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 6,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos45",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 3,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 5,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos46",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 7,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 4,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos47",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 2,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos48",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 5,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos49",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 2,
+        "positive": 1,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 6,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  },
+  {
+    "component_id": "kos50",
+    "eligible_views": 8,
+    "selected": [
+      {
+        "position": 1,
+        "positive": 0,
+        "reason": "rank",
+        "inclusion_probability": 1.0
+      },
+      {
+        "position": 3,
+        "positive": 0,
+        "reason": "audit",
+        "inclusion_probability": 0.14285714285714285
+      }
+    ]
+  }
+]

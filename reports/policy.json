@@ -1,0 +1,248 @@
+{
+  "score": [
+    {
+      "budget": 1,
+      "reviewed": 48,
+      "components": 48,
+      "found": 40,
+      "uniform_expected": 6.267857142857142,
+      "audit_expected": 6.267857142857142,
+      "naive_reviewed_share": 0.13058035714285712,
+      "ht_share_sd": 0.04849654209140133
+    },
+    {
+      "budget": 2,
+      "reviewed": 96,
+      "components": 48,
+      "found": 46,
+      "uniform_expected": 12.464285714285712,
+      "audit_expected": 41.142857142857146,
+      "naive_reviewed_share": 0.431547619047619,
+      "ht_share_sd": 0.020224456115965624
+    },
+    {
+      "budget": 3,
+      "reviewed": 144,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 18.589285714285715,
+      "audit_expected": 46.333333333333336,
+      "naive_reviewed_share": 0.33564814814814814,
+      "ht_share_sd": 0.008256599634904386
+    },
+    {
+      "budget": 4,
+      "reviewed": 192,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 24.64285714285714,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.2604166666666667,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 5,
+      "reviewed": 240,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 30.625,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.20833333333333334,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 6,
+      "reviewed": 288,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 36.53571428571429,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1736111111111111,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 7,
+      "reviewed": 336,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 42.375,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1488095238095238,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 8,
+      "reviewed": 383,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 48.0,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.13054830287206268,
+      "ht_share_sd": 0.0
+    }
+  ],
+  "blur2": [
+    {
+      "budget": 1,
+      "reviewed": 48,
+      "components": 48,
+      "found": 40,
+      "uniform_expected": 6.267857142857142,
+      "audit_expected": 6.267857142857142,
+      "naive_reviewed_share": 0.13058035714285712,
+      "ht_share_sd": 0.04849654209140133
+    },
+    {
+      "budget": 2,
+      "reviewed": 96,
+      "components": 48,
+      "found": 46,
+      "uniform_expected": 12.464285714285712,
+      "audit_expected": 41.142857142857146,
+      "naive_reviewed_share": 0.431547619047619,
+      "ht_share_sd": 0.020224456115965624
+    },
+    {
+      "budget": 3,
+      "reviewed": 144,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 18.589285714285715,
+      "audit_expected": 46.333333333333336,
+      "naive_reviewed_share": 0.33564814814814814,
+      "ht_share_sd": 0.008256599634904386
+    },
+    {
+      "budget": 4,
+      "reviewed": 192,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 24.64285714285714,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.2604166666666667,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 5,
+      "reviewed": 240,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 30.625,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.20833333333333334,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 6,
+      "reviewed": 288,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 36.53571428571429,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1736111111111111,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 7,
+      "reviewed": 336,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 42.375,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1488095238095238,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 8,
+      "reviewed": 383,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 48.0,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.13054830287206268,
+      "ht_share_sd": 0.0
+    }
+  ],
+  "blur5": [
+    {
+      "budget": 1,
+      "reviewed": 48,
+      "components": 48,
+      "found": 34,
+      "uniform_expected": 6.267857142857142,
+      "audit_expected": 6.267857142857142,
+      "naive_reviewed_share": 0.13058035714285712,
+      "ht_share_sd": 0.04849654209140133
+    },
+    {
+      "budget": 2,
+      "reviewed": 96,
+      "components": 48,
+      "found": 41,
+      "uniform_expected": 12.464285714285712,
+      "audit_expected": 36.00000000000001,
+      "naive_reviewed_share": 0.3779761904761905,
+      "ht_share_sd": 0.025582138305829533
+    },
+    {
+      "budget": 3,
+      "reviewed": 144,
+      "components": 48,
+      "found": 45,
+      "uniform_expected": 18.589285714285715,
+      "audit_expected": 42.166666666666664,
+      "naive_reviewed_share": 0.2951388888888889,
+      "ht_share_sd": 0.01751489277414979
+    },
+    {
+      "budget": 4,
+      "reviewed": 192,
+      "components": 48,
+      "found": 47,
+      "uniform_expected": 24.64285714285714,
+      "audit_expected": 45.6,
+      "naive_reviewed_share": 0.24791666666666667,
+      "ht_share_sd": 0.0090446517366521
+    },
+    {
+      "budget": 5,
+      "reviewed": 240,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 30.625,
+      "audit_expected": 47.25,
+      "naive_reviewed_share": 0.20520833333333333,
+      "ht_share_sd": 0.00452232586832605
+    },
+    {
+      "budget": 6,
+      "reviewed": 288,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 36.53571428571429,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1736111111111111,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 7,
+      "reviewed": 336,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 42.375,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.1488095238095238,
+      "ht_share_sd": 0.0
+    },
+    {
+      "budget": 8,
+      "reviewed": 383,
+      "components": 48,
+      "found": 48,
+      "uniform_expected": 48.0,
+      "audit_expected": 48.0,
+      "naive_reviewed_share": 0.13054830287206268,
+      "ht_share_sd": 0.0
+    }
+  ]
+}
