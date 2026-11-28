@@ -1,0 +1,314 @@
+{
+  "effects": {
+    "blur2": {
+      "difference": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "lost": 0,
+      "gained": 0,
+      "exact_mcnemar_p": 1.0
+    },
+    "blur5": {
+      "difference": -0.125,
+      "interval": [
+        -0.22916666666666666,
+        -0.041666666666666664
+      ],
+      "lost": 6,
+      "gained": 0,
+      "exact_mcnemar_p": 0.03125
+    }
+  },
+  "paired_items": [
+    {
+      "component_id": "kos01",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos02",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos03",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos04",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos05",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos06",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos07",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos08",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos09",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos10",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos11",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos12",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos13",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos14",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos15",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos16",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos17",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos18",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos19",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos20",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos21",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos22",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos23",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos24",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos25",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos27",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos28",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos29",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos30",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos31",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos32",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos33",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos35",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos36",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos37",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos38",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos39",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos40",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos41",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos42",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos43",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos44",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos45",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos46",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 0
+    },
+    {
+      "component_id": "kos47",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos48",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos49",
+      "score": 1,
+      "blur2": 1,
+      "blur5": 1
+    },
+    {
+      "component_id": "kos50",
+      "score": 0,
+      "blur2": 0,
+      "blur5": 0
+    }
+  ]
+}
