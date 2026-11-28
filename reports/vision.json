@@ -1,0 +1,40 @@
+{
+  "pooled": {
+    "views": 383,
+    "positive": 50,
+    "average_precision": 0.847301483352656,
+    "line_baseline_ap": 0.8222892082857034,
+    "auroc": 0.9555555555555555,
+    "top_tile_hits": 45
+  },
+  "ap_gain_interval": [
+    -0.034353678734810815,
+    0.0873215067713115
+  ],
+  "by_fold": [
+    {
+      "views": 135,
+      "positive": 18,
+      "average_precision": 0.9092126965048402,
+      "line_baseline_ap": 0.8586665862600265,
+      "auroc": 0.9762583095916428,
+      "top_tile_hits": 17
+    },
+    {
+      "views": 136,
+      "positive": 18,
+      "average_precision": 0.8380505691585021,
+      "line_baseline_ap": 0.8194615835420433,
+      "auroc": 0.9637476459510357,
+      "top_tile_hits": 15
+    },
+    {
+      "views": 112,
+      "positive": 14,
+      "average_precision": 0.8227921917978942,
+      "line_baseline_ap": 0.8145482391172046,
+      "auroc": 0.9198250728862973,
+      "top_tile_hits": 13
+    }
+  ]
+}

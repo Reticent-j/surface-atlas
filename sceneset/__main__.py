@@ -1,11 +1,17 @@
 import argparse
 import json
 
-from . import atlas
+from . import atlas, vision
 
 parser = argparse.ArgumentParser(prog="python -m sceneset")
 commands = parser.add_subparsers(dest="command", required=True)
-stages = {"fetch": atlas.fetch, "atlas": atlas.run}
+stages = {"fetch": atlas.fetch, "atlas": atlas.run, "vision": vision.run}
 for name in stages:
     commands.add_parser(name)
-stages[parser.parse_args().command]()
+scorer = commands.add_parser("score")
+scorer.add_argument("image")
+args = parser.parse_args()
+if args.command == "score":
+    print(json.dumps(vision.score_image(args.image), indent=2))
+else:
+    stages[args.command]()

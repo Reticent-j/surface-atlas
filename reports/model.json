@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "features": [
+    "dark_peak",
+    "dark_mean",
+    "short_line_peak",
+    "short_line_mean",
+    "long_line_peak",
+    "long_line_mean",
+    "texture_mean"
+  ],
+  "coef": [
+    -1.4285217064404605,
+    -0.10773533615841631,
+    1.0574398210356943,
+    -2.6951033683506616,
+    8.750284823760607,
+    -0.5137378292312594,
+    0.20716821220335072
+  ],
+  "intercept": -15.84742779732004
+}
